@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CyberSafe AI — Cybersecurity Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grid-bg"></div>
+
+  <aside id="sidebar">
+    <div class="brand"><span class="logo">&#9672;</span> CYBERSAFE<span class="ai">.AI</span></div>
+    <button id="newChat" class="btn primary">+ NEW CHAT</button>
+    <div class="side-title">HISTORY</div>
+    <ul id="history"></ul>
+    <button id="clearHistory" class="btn ghost small">CLEAR HISTORY</button>
+  </aside>
+
+  <main>
+    <header>
+      <button id="menuBtn" class="btn ghost icon" aria-label="Menu">&#9776;</button>
+      <div class="title">CYBER<span>SAFE</span> ASSISTANT</div>
+      <nav>
+        <button class="nav-btn" data-q="latest cybersecurity news">NEWS</button>
+        <button class="nav-btn" data-q="tips to protect my information online">ONLINE TIPS</button>
+        <button class="nav-btn" data-q="simple ways to protect my device">DEVICE SAFETY</button>
+        <button class="nav-btn" data-q="what is hacking">HACKING</button>
+      </nav>
+      <button id="voiceToggle" class="btn ghost small" title="Read replies aloud">VOICE: OFF</button>
+    </header>
+
+    <section id="videoStrip" class="strip" aria-label="What is hacking video"></section>
+
+    <section id="chat" aria-live="polite"></section>
+
+    <div class="chips">
+      <button class="chip" data-q="latest cybersecurity news">Latest news</button>
+      <button class="chip" data-q="how do I make a strong password">Strong passwords</button>
+      <button class="chip" data-q="how do I spot phishing">Spot phishing</button>
+      <button class="chip" data-q="protect my phone">Protect my phone</button>
+      <button class="chip" data-q="what is ransomware">Ransomware</button>
+    </div>
+
+    <form id="composer" autocomplete="off">
+      <button type="button" id="mic" class="btn ghost icon" title="Speak">&#127908;</button>
+      <input id="input" type="text" placeholder="Ask about cybersecurity, or say 'latest news'..." aria-label="Message">
+      <button type="submit" class="btn primary">SEND</button>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

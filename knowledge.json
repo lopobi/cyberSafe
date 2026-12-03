@@ -1,0 +1,140 @@
+[
+  {
+    "id": "greeting",
+    "title": "Hello",
+    "examples": "hello hi hey good morning good evening howdy start",
+    "answer": "<h4>WELCOME</h4>Hi! I'm CyberSafe AI. I can explain cyber threats in plain language, pull the <strong>latest cybersecurity news</strong>, and give you simple steps to protect your accounts and devices.<br><br>Try: <em>\"latest news\"</em>, <em>\"how do I make a strong password\"</em> or <em>\"protect my phone\"</em>."
+  },
+  {
+    "id": "thanks",
+    "title": "Thanks",
+    "examples": "thanks thank you cheers appreciate awesome great helpful",
+    "answer": "You're welcome! Stay safe out there. Ask me anything else about protecting your data."
+  },
+  {
+    "id": "help",
+    "title": "What can you do",
+    "examples": "help what can you do features commands how do you work who are you",
+    "answer": "<h4>WHAT I CAN DO</h4><ul><li><strong>News:</strong> search the web for current cybersecurity news (say \"news about ransomware\")</li><li><strong>Simple explanations:</strong> phishing, malware, hacking, VPNs and more</li><li><strong>Online safety tips:</strong> passwords, 2FA, privacy, scams</li><li><strong>Device protection:</strong> phone, laptop, Wi-Fi, router</li><li><strong>Voice:</strong> press the mic to talk, turn VOICE on to hear replies</li></ul>"
+  },
+  {
+    "id": "hacking",
+    "title": "What is hacking",
+    "examples": "what is hacking hacker hack hacked explain hacking meaning of hacking how do hackers work cyber attack cyberattack types of hackers",
+    "answer": "<h4>WHAT IS HACKING?</h4>Hacking is getting into a device, account or network <strong>without permission</strong>.<ul><li><strong>Black-hat hackers:</strong> criminals who steal data or money.</li><li><strong>White-hat hackers:</strong> hired to find weak spots and fix them.</li><li><strong>How it usually happens:</strong> tricked users (phishing), weak or reused passwords, and out-of-date software.</li></ul>Most hacks target <em>people</em>, not computers. So your habits matter more than fancy tools."
+  },
+  {
+    "id": "password",
+    "title": "Strong passwords",
+    "examples": "password passwords strong password make a password create password passphrase password manager reuse password weak password change password",
+    "answer": "<h4>STRONG PASSWORDS</h4><ol><li>Use a <strong>passphrase</strong>: 4+ random words, like <em>lamp-river-orbit-cheese</em>. Long beats complex.</li><li>Use a <strong>different password for every account</strong>. One leak should never open everything.</li><li>Let a <strong>password manager</strong> (Bitwarden, 1Password, KeePass) create and remember them.</li><li>Never use names, birthdays or \"123456\".</li><li>Change a password right away if a site you use is breached.</li></ol>"
+  },
+  {
+    "id": "mfa",
+    "title": "Two-factor authentication",
+    "examples": "2fa two factor two-factor multi factor mfa authenticator verification code one time pin otp second step login security",
+    "answer": "<h4>TWO-FACTOR (2FA)</h4>2FA adds a second proof that it's really you, so a stolen password alone is useless.<ul><li>Turn it on for <strong>email, banking, social media and cloud storage</strong> first.</li><li>Prefer an <strong>authenticator app</strong> or a hardware key over SMS codes.</li><li>Save your <strong>backup codes</strong> somewhere offline.</li><li>Never read a code out to anyone who calls or messages you. Real companies never ask.</li></ul>"
+  },
+  {
+    "id": "phishing",
+    "title": "Phishing",
+    "examples": "phishing phish spot phishing fake email suspicious email suspicious link scam email smishing vishing fake message fake website fake login click link spoof",
+    "answer": "<h4>SPOTTING PHISHING</h4>Phishing = a fake message pretending to be a bank, courier, boss or friend to steal your details.<ul><li><strong>Urgency or fear:</strong> \"Your account will be closed in 24h!\"</li><li><strong>Odd sender or link:</strong> hover over a link to see where it really goes.</li><li><strong>Unexpected attachments</strong> or requests for passwords, PINs or OTPs.</li><li><strong>Too good to be true</strong> prizes and refunds.</li></ul><strong>If unsure:</strong> don't click. Open the official app or type the website yourself, or call the number printed on your card."
+  },
+  {
+    "id": "malware",
+    "title": "Malware",
+    "examples": "malware virus trojan spyware worm adware keylogger infected infection computer virus remove virus malicious software",
+    "answer": "<h4>MALWARE, SIMPLY</h4>Malware is harmful software.<ul><li><strong>Virus/worm:</strong> spreads between files or devices.</li><li><strong>Trojan:</strong> looks useful, secretly does damage.</li><li><strong>Spyware / keylogger:</strong> quietly watches what you type.</li><li><strong>Ransomware:</strong> locks your files for payment.</li></ul><strong>Avoid it:</strong> install apps only from official stores, skip cracked software, keep your system updated and run a trusted antivirus (Windows Defender is solid)."
+  },
+  {
+    "id": "ransomware",
+    "title": "Ransomware",
+    "examples": "ransomware ransom encrypted files locked files pay ransom lockbit decrypt files held hostage",
+    "answer": "<h4>RANSOMWARE</h4>Ransomware locks your files and demands money to unlock them.<ul><li><strong>Best defence:</strong> regular <strong>offline backups</strong> (an external drive you unplug, plus a cloud copy).</li><li>Don't open unexpected attachments or cracked software.</li><li>Keep your system and apps updated.</li><li><strong>If hit:</strong> disconnect from Wi-Fi, don't pay, report it, and restore from backup.</li></ul>"
+  },
+  {
+    "id": "wifi",
+    "title": "Wi-Fi & public networks",
+    "examples": "wifi wi-fi public wifi free wifi hotspot coffee shop airport network router home network secure wifi wpa wireless",
+    "answer": "<h4>SAFER WI-FI</h4><ul><li><strong>Public Wi-Fi:</strong> avoid banking or logging into sensitive accounts, or use a VPN or your mobile data instead.</li><li><strong>Home router:</strong> change the default admin password, use <strong>WPA2/WPA3</strong>, and update the firmware.</li><li>Give guests a separate <strong>guest network</strong>.</li><li>Turn off WPS and remote admin if you don't use them.</li></ul>"
+  },
+  {
+    "id": "vpn",
+    "title": "VPN",
+    "examples": "vpn virtual private network do i need a vpn proxy hide ip encrypt traffic",
+    "answer": "<h4>VPN IN PLAIN WORDS</h4>A VPN wraps your internet traffic in an encrypted tunnel, which helps on <strong>public Wi-Fi</strong> and hides your activity from the network owner.<ul><li>It does <strong>not</strong> stop phishing, malware or bad passwords.</li><li>Pick a paid, audited provider with a no-logs policy. Avoid free VPNs, because many sell your data.</li></ul>"
+  },
+  {
+    "id": "updates",
+    "title": "Updates",
+    "examples": "update updates patch software update outdated automatic updates upgrade operating system security patch vulnerability",
+    "answer": "<h4>KEEP EVERYTHING UPDATED</h4>Updates fix security holes that criminals actively use.<ul><li>Turn on <strong>automatic updates</strong> for your phone, computer, browser and apps.</li><li>Restart when asked, since many patches only apply after a reboot.</li><li>Replace devices that no longer receive updates.</li></ul>"
+  },
+  {
+    "id": "backup",
+    "title": "Backups",
+    "examples": "backup backups back up data recovery restore lose files cloud backup external drive 3-2-1",
+    "answer": "<h4>BACK UP YOUR DATA</h4>Follow the <strong>3-2-1 rule</strong>: <strong>3</strong> copies, on <strong>2</strong> different types of storage, with <strong>1</strong> kept off-site (cloud or a drive stored elsewhere). Turn on automatic backups and test a restore once in a while."
+  },
+  {
+    "id": "devices",
+    "title": "Protect your devices",
+    "examples": "simple ways to protect my device devices secure my devices protect my gadgets device safety device security tips keep my devices safe",
+    "answer": "<h4>SIMPLE WAYS TO PROTECT YOUR DEVICES</h4><ol><li><strong>Update:</strong> turn on automatic updates for the system, apps and browser.</li><li><strong>Lock:</strong> use a strong PIN or password and auto-lock the screen.</li><li><strong>Install carefully:</strong> only from official stores, and skip cracked software.</li><li><strong>Protect:</strong> keep the built-in antivirus and firewall on.</li><li><strong>Encrypt and track:</strong> enable device encryption and Find My Device.</li><li><strong>Back up</strong> your files regularly.</li><li><strong>Secure your Wi-Fi:</strong> change the router's default password.</li></ol>Want details? Ask about <em>\"protect my phone\"</em> or <em>\"protect my computer\"</em>."
+  },
+  {
+    "id": "phone",
+    "title": "Protect your phone",
+    "examples": "phone smartphone mobile android iphone ios protect my phone secure phone app permissions lost phone stolen phone sim swap tablet",
+    "answer": "<h4>PROTECT YOUR PHONE</h4><ol><li>Set a <strong>6-digit PIN or password</strong> plus fingerprint or face unlock.</li><li>Turn on <strong>auto-updates</strong> for the system and apps.</li><li>Install apps only from <strong>Google Play / App Store</strong> and review permissions (a torch app doesn't need your contacts).</li><li>Enable <strong>Find My Device / Find My iPhone</strong> so you can locate or wipe it.</li><li>Add a <strong>SIM PIN</strong> and ask your network about SIM-swap protection.</li><li>Don't tap links in unexpected SMS or WhatsApp messages.</li></ol>"
+  },
+  {
+    "id": "computer",
+    "title": "Protect your computer",
+    "examples": "computer laptop pc windows mac secure computer protect my device protect my laptop protect devices antivirus firewall device security encrypt disk screen lock",
+    "answer": "<h4>PROTECT YOUR COMPUTER</h4><ol><li>Turn on <strong>automatic updates</strong>.</li><li>Keep the built-in <strong>firewall and antivirus</strong> switched on (Windows Security / macOS Gatekeeper).</li><li>Use a standard account for daily work, not an administrator account.</li><li>Enable <strong>disk encryption</strong> (BitLocker / FileVault).</li><li>Lock the screen when you step away (<em>Win+L</em>).</li><li>Back up your files regularly.</li></ol>"
+  },
+  {
+    "id": "tips",
+    "title": "Protect your info online",
+    "examples": "tips online safety stay safe online protect my information protect my data protect personal information internet safety cyber hygiene how to stay safe privacy tips secure my accounts",
+    "answer": "<h4>PROTECT YOUR INFO ONLINE</h4><ol><li><strong>Unique, long passwords</strong> kept in a password manager.</li><li><strong>2FA</strong> on email, banking and social media.</li><li><strong>Think before you click</strong>: verify unexpected links and attachments.</li><li><strong>Share less:</strong> keep your ID number, address and birthday off public profiles.</li><li>Check privacy settings on social apps regularly.</li><li>Check if you were in a breach at <em>haveibeenpwned.com</em>.</li><li>Update software and back up your data.</li></ol>Ask me about any of these for step-by-step help."
+  },
+  {
+    "id": "social",
+    "title": "Social media privacy",
+    "examples": "social media facebook instagram whatsapp tiktok twitter x privacy settings profile oversharing account hacked hijacked",
+    "answer": "<h4>SOCIAL MEDIA PRIVACY</h4><ul><li>Set your profile to <strong>private</strong> and review who can see posts and your phone number.</li><li>Don't post tickets, IDs, home address or live location.</li><li>Turn on <strong>2FA</strong> and review logged-in devices.</li><li>Be wary of friend requests from strangers and of \"your friend\" asking for money. Their account may be hacked.</li></ul>"
+  },
+  {
+    "id": "scams",
+    "title": "Scams & fraud",
+    "examples": "scam scams fraud fake bank call money transfer investment scam romance scam sms fraud sim swap deepfake ai voice clone refund scam job scam",
+    "answer": "<h4>COMMON SCAMS</h4><ul><li><strong>Bank impersonation:</strong> callers say your account is \"under attack\". Hang up and call the number on your card.</li><li><strong>Fake prizes / refunds / jobs:</strong> you never pay to receive money or get hired.</li><li><strong>Romance and investment scams:</strong> beware anyone online who asks for money.</li><li><strong>AI voice and video fakes:</strong> verify urgent money requests through a second channel, like a call back.</li></ul><strong>Rule:</strong> slow down. Scammers rely on panic."
+  },
+  {
+    "id": "breach",
+    "title": "Data breach / hacked",
+    "examples": "data breach breached leaked leak my account was hacked i was hacked i think i was hacked been hacked got hacked suspect hacked what to do if hacked stolen identity identity theft compromised account password leaked",
+    "answer": "<h4>IF YOU THINK YOU WERE HACKED</h4><ol><li>Change the password for the account (and anywhere you reused it) from a <strong>clean device</strong>.</li><li>Turn on <strong>2FA</strong> and sign out all other sessions.</li><li>Run a full antivirus scan.</li><li>Tell your bank if money or card details might be involved.</li><li>Warn contacts if your email or social account sent spam.</li><li>Watch for strange activity over the next weeks.</li></ol>"
+  },
+  {
+    "id": "browser",
+    "title": "Safe browsing",
+    "examples": "browser browsing chrome firefox safari edge extensions cookies https lock padlock downloads pop up safe browsing",
+    "answer": "<h4>SAFE BROWSING</h4><ul><li>Keep your browser updated and use only a few trusted <strong>extensions</strong>.</li><li>Look for <strong>https</strong>, but remember that a padlock doesn't prove a site is honest. Check the domain spelling.</li><li>Don't download software from pop-ups or ads.</li><li>Don't let sites save card details on shared computers.</li></ul>"
+  },
+  {
+    "id": "kids",
+    "title": "Family & kids",
+    "examples": "kids children child parents family teen cyberbullying parental controls safe for children screen time",
+    "answer": "<h4>FAMILY SAFETY</h4><ul><li>Use <strong>parental controls</strong> and child-safe profiles.</li><li>Talk openly. Kids should feel safe telling you about weird messages.</li><li>Teach: never share address, school or photos with strangers.</li><li>Keep gaming and social accounts private with strong passwords.</li></ul>"
+  },
+  {
+    "id": "encryption",
+    "title": "Encryption",
+    "examples": "encryption encrypt encrypted what is encryption end to end e2ee secure messaging signal",
+    "answer": "<h4>ENCRYPTION, SIMPLY</h4>Encryption scrambles data so only someone with the right key can read it. <strong>End-to-end encrypted</strong> apps (Signal, WhatsApp) mean even the company can't read your messages. Turn on <strong>device encryption</strong> too, so a lost laptop or phone doesn't leak your files."
+  }
+]
